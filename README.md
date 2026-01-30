@@ -11,6 +11,18 @@ A PHP-based web application for maintaining a healthy diet by tracking daily foo
 - Overeating Warning System  
 - Admin Dashboard  
 
+## 🖼 Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### User Calorie Limit
+![User Calorie Limit ](screenshots/services.png)
+
+### Food Log 
+![Food Log ](screenshots/services2.png)
+
+
 ## 🛠 Technology Stack
 - PHP  
 - MySQL  
